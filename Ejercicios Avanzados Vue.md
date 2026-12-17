@@ -45,23 +45,6 @@ Cuando un usuario realiza una búsqueda, aplica un filtro o avanza de página y 
 
 ---
 
-## Bloque 3: Reutilización de lógica asíncrona (*Composables*)
-
-**El problema:**  
-Repetir bloques `try / catch`, llamadas `fetch` y variables de `loading`/`error` en cada vista hace que el código sea difícil de mantener y propenso a errores.
-
-### Preguntas de investigación
-* ¿Qué es un ***Composable*** en Vue 3 y en qué se diferencia de una función utilitaria clásica de JavaScript o de un componente `.vue`?
-* ¿Qué es una **condición de carrera (*race condition*)** al realizar peticiones asíncronas a una API desde un buscador?
-* ¿Cómo funciona la API nativa `AbortController` de JavaScript para cancelar una petición `fetch` en curso?
-
-### Reto práctico
-1. Investiga la convención de nombres y estructura de la carpeta `src/composables/` y crea tu propio `useFetch.js` reutilizable.
-2. Elimina las llamadas `fetch` directas de tus vistas y asegúrate de gestionar visualmente los tres estados de toda operación asíncrona: **cargando**, **error** y **estado vacío**.
-3. **Investigación extra (Opcional):** Integra `AbortController` en tu *composable* para cancelar peticiones obsoletas si el usuario lanza una nueva antes de que termine la anterior.
-
----
-
 ## Bloque 4: Gestión de estado global y persistencia (Pinia)
 
 **El problema:**  
@@ -80,7 +63,7 @@ Cuando varios componentes no relacionados directamente necesitan compartir infor
 
 ---
 
-## Bloque 5: Seguridad en el cliente y Navigation Guards
+## Bloque 4: Seguridad en el cliente y Navigation Guards
 
 **El problema:**  
 En una aplicación real existen zonas privadas o restringidas a las que no se debe permitir acceder si el usuario no cumple ciertos requisitos (como estar autenticado).
